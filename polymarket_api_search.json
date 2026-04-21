@@ -1,0 +1,74 @@
+[
+  {
+    "url": "https://docs.polymarket.com/concepts/markets-events",
+    "name": "Markets & Events",
+    "snippet": "An event is a container that groups one or more related markets together. Events provide organizational structure and enable multi-outcome predictions. ​.",
+    "host_name": "docs.polymarket.com",
+    "rank": 0,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://docs.polymarket.com/api-reference/introduction",
+    "name": "Introduction - Polymarket Documentation",
+    "snippet": "The CLOB API has both public endpoints (orderbook, prices) and authenticated endpoints (order management). See Authentication for details. ​. Next Steps ...",
+    "host_name": "docs.polymarket.com",
+    "rank": 1,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://docs.polymarket.com",
+    "name": "Polymarket Documentation: Overview",
+    "snippet": "Set up your environment and make your first API call in minutes. Core Concepts. Understand markets , events , tokens, and how trading works. API Reference.",
+    "host_name": "docs.polymarket.com",
+    "rank": 2,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://docs.polymarket.com/api-reference/markets/get-clob-market-info",
+    "name": "Get CLOB market info",
+    "snippet": "Returns all CLOB -level parameters for a market in a single call — tokens, tick size, base fees, rewards, RFQ status, and fee details.",
+    "host_name": "docs.polymarket.com",
+    "rank": 5,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://docs.polymarket.com/market-data/fetching-markets",
+    "name": "Fetching Markets",
+    "snippet": "The most efficient approach is to use the events endpoint with active=true&closed=false , as events contain their associated markets . curl \"https://gamma- api ...",
+    "host_name": "docs.polymarket.com",
+    "rank": 6,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://docs.polymarket.com/api-reference/authentication",
+    "name": "Authentication",
+    "snippet": "Authentication. Copy page. How to authenticate requests to the CLOB API . Copy page. The CLOB API uses two levels of authentication: L1 (Private Key) and L2 (API ...",
+    "host_name": "docs.polymarket.com",
+    "rank": 7,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://mintlify.com/Polymarket/clob-client/concepts/markets",
+    "name": "Markets - Polymarket CLOB Client",
+    "snippet": "Polymarket markets represent prediction markets where users trade on the outcome of real-world events. Each market consists of conditional tokens that ...",
+    "host_name": "mintlify.com",
+    "rank": 8,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://github.com/Polymarket/py-clob-client",
+    "name": "Python client for the Polymarket CLOB",
+    "snippet": "The examples below are short and copy‑pasteable. What you need: Python 3.9 +; Private key that owns funds on Polymarket; Optional: a proxy/funder address if ...",
+    "host_name": "github.com",
+    "rank": 9,
+    "date": "",
+    "favicon": ""
+  }
+]

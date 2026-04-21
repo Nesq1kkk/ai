@@ -1,0 +1,92 @@
+[
+  {
+    "url": "https://docs.polymarket.com/api-reference/markets/get-prices-history",
+    "name": "Get prices history - Polymarket Documentation",
+    "snippet": "Get prices history. Copy page. Retrieve historical price data for a market. Copy page. GET. https://clob.polymarket.com, https://clob-staging.polymarket.com. Missing: token_id | Show results with: token_id",
+    "host_name": "docs.polymarket.com",
+    "rank": 0,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://docs.polymarket.com/trading/clients/public",
+    "name": "Public Methods - Polymarket Documentation",
+    "snippet": "Get historical price data for a token. ... The token ID to fetch price history for. ... Optional start timestamp (Unix seconds) for the price history range.",
+    "host_name": "docs.polymarket.com",
+    "rank": 1,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://docs.polymarket.com/api-reference/authentication",
+    "name": "Authentication - Polymarket Documentation",
+    "snippet": "The Gamma API, Data API, and CLOB read endpoints (orderbook, prices, spreads) require no authentication. Authenticated (CLOB). CLOB trading endpoints ...",
+    "host_name": "docs.polymarket.com",
+    "rank": 2,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://docs.polymarket.com/trading/orderbook",
+    "name": "Orderbook - Polymarket Documentation",
+    "snippet": "The orderbook is a public endpoint — no authentication required. You can read prices and liquidity using the SDK or REST API directly. TypeScript. Python.",
+    "host_name": "docs.polymarket.com",
+    "rank": 3,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://github.com/Polymarket/py-clob-client/issues/216",
+    "name": "prices-history end point returns empty data for resolved markets at",
+    "snippet": "The /prices-history endpoint only returns historical data at 12+ hour granularity for resolved/closed markets, even for extremely high-volume ...",
+    "host_name": "github.com",
+    "rank": 4,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://docs.polymarket.com/trading/orders/overview",
+    "name": "Overview - Polymarket Documentation",
+    "snippet": "If you prefer to use the REST API directly, you'll need to manage order signing yourself. ... createAndPostOrder( { tokenID: \"TOKEN_ID\", price: 0.5, size: 10, ...",
+    "host_name": "docs.polymarket.com",
+    "rank": 5,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://github.com/Polymarket/agent-skills/blob/main/market-data.md",
+    "name": "agent-skills/market-data.md at main - GitHub",
+    "snippet": "# All active events GET https://gamma-api.polymarket.com/events?active ... curl \"https://clob.polymarket.com/price?token_id=TOKEN_ID&side=BUY\". Midpoint.",
+    "host_name": "github.com",
+    "rank": 6,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://docs.polymarket.com/quickstart",
+    "name": "Quickstart - Polymarket Documentation",
+    "snippet": "All data endpoints are public — no API key or authentication needed. Use the markets endpoint to find a market and get its token IDs: cURL. TypeScript. Python.",
+    "host_name": "docs.polymarket.com",
+    "rank": 7,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://github.com/Polymarket/py-clob-client/issues/273",
+    "name": "PolyApiException[status_code=None, error_message=Request",
+    "snippet": "17:48:14 | [Poly] ORDER REQUEST: {\"token_id\": \"99258577478211602511334769156801132421571371614708399872000923947126441901284\", \"amount\": 2.0, \" ...",
+    "host_name": "github.com",
+    "rank": 8,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://github.com/Polymarket/py-clob-client-v2",
+    "name": "Polymarket/py-clob-client-v2 - GitHub",
+    "snippet": "The client has two authentication levels: L1 — wallet signature (EIP-712). Required to create or derive API keys. client = ClobClient ...",
+    "host_name": "github.com",
+    "rank": 9,
+    "date": "Apr 18, 2026",
+    "favicon": ""
+  }
+]

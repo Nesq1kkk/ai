@@ -1,0 +1,83 @@
+[
+  {
+    "url": "https://docs.polymarket.com/market-data/fetching-markets",
+    "name": "Fetching Markets",
+    "snippet": "For category browsing: Use tag filtering to reduce API calls · For complete market discovery: Use ... Read more",
+    "host_name": "docs.polymarket.com",
+    "rank": 0,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://gist.github.com/Archetapp/7680adabc48f812a561ca79d73cbac69",
+    "name": "Polymarket BTC 5-Minute Up/Down Trading Bot",
+    "snippet": "One API call to gamma - api . polymarket .com/ events ? slug =... returns the market with Up/Down token IDs and current prices. No scanning or searching required. Read more",
+    "host_name": "gist.github.com",
+    "rank": 2,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://docs.polymarket.com/api-reference/introduction",
+    "name": "Introduction - Polymarket Documentation",
+    "snippet": "The Gamma API and Data API are fully public — no authentication required. The CLOB API has both public endpoints (orderbook, prices) and authenticated endpoints ... Read more",
+    "host_name": "docs.polymarket.com",
+    "rank": 3,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://docs.polymarket.com/concepts/markets-events",
+    "name": "Markets & Events",
+    "snippet": "The event and market are essentially equivalent. Event : Will Bitcoin reach $100,000 by December 2024? ... # Fetch event by slug curl \"https:// gamma - api . polymarket ... Read more",
+    "host_name": "docs.polymarket.com",
+    "rank": 4,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://medium.com/@gwrx2005/the-polymarket-api-architecture-endpoints-and-use-cases-f1d88fa6c1bf",
+    "name": "The Polymarket API: Architecture, Endpoints, and Use Cases",
+    "snippet": "Gamma API — Market Data Endpoints . The Gamma API is primarily used to retrieve information about events and markets on Polymarket . It ... Read more",
+    "host_name": "medium.com",
+    "rank": 5,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://docs.polymarket.com/market-data/overview",
+    "name": "Overview - Polymarket Documentation",
+    "snippet": "Endpoints are split across three APIs. See the API Reference for full endpoint documentation with parameters and response schemas. ​. Gamma API - Events ... Read more",
+    "host_name": "docs.polymarket.com",
+    "rank": 6,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://github.com/handiko/Polymarket-Market-Finder/blob/main/README.md",
+    "name": "Polymarket-Market-Finder/README.md at main",
+    "snippet": "Polymarket Live Bitcoin (and Ethereum) Market Finder . A Python utility to deterministically discover active Polymarket Bitcoin (BTC) 5-minute and 15-minute \"Up/ ... Read more",
+    "host_name": "github.com",
+    "rank": 7,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://docs.bitquery.io/docs/examples/polymarket-api",
+    "name": "Polymarket API - Trade, Prices & Market Data",
+    "snippet": "Use the Polymarket Markets API (CTF Exchange) to query market data by slug, condition ID, outcome token, or event. ... Where can I get the Polymarket 5-minute BTC ... Read more",
+    "host_name": "docs.bitquery.io",
+    "rank": 8,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.reddit.com/r/PredictionsMarkets/comments/1q9uwxr/how_to_fetch_15minute_crypto_markets_via",
+    "name": "How to fetch 15-minute crypto markets via Polymarket API?",
+    "snippet": "Just use https://gamma-api.polymarket[.com]/events/slug/btc-updown-15m-{epoch } where the epoch is the unix timestamp in seconds of the 15 ... Read more",
+    "host_name": "www.reddit.com",
+    "rank": 9,
+    "date": "",
+    "favicon": ""
+  }
+]
